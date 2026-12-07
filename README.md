@@ -12,7 +12,7 @@ Write-ups of security investigations and hands-on practice. Work investigations 
 
 | Lab | Platform | Skills |
 |-----|----------|--------|
-| _Coming soon_ | TryHackMe | |
+| [TryHackMe learning log](labs/tryhackme-learning-log.md) | TryHackMe | Linux, defensive and offensive security fundamentals |
 
 ## Skills covered
 
