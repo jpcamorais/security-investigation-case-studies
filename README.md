@@ -1,18 +1,22 @@
-﻿# Security Investigation Case Studies
+# Security Investigation Case Studies
 
-Sanitised write-ups of security investigations carried out in a Microsoft 365 / Defender environment. All client, user, device and infrastructure details have been removed.
+Write-ups of security investigations and hands-on practice. Work investigations are sanitised: all client, user, device and infrastructure details have been removed. Labs are clearly marked as practice.
 
-Each case study follows the same structure: detection → investigation → evidence → assessment → outcome.
-
-## Case studies
+## Work investigations (sanitised)
 
 | # | Title | Tools | Outcome |
 |---|-------|-------|---------|
 | 001 | [Outbound malware detection: Mimecast + Defender XDR](case-studies/001-outbound-malware-detection-mimecast-defender/) | Defender XDR, KQL, Mimecast, PowerShell | Likely false positive, no compromise |
 
+## Labs and practice
+
+| Lab | Platform | Skills |
+|-----|----------|--------|
+| _Coming soon_ | TryHackMe | |
+
 ## Skills covered
 
-Microsoft Defender XDR · Advanced Hunting (KQL) · Mimecast · Endpoint and network telemetry · Process-tree analysis · Authenticode verification · Incident documentation
+Microsoft Defender XDR, Advanced Hunting (KQL), Mimecast, endpoint and network telemetry, process-tree analysis, Authenticode verification, incident documentation.
 
 ## About
 
