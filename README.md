@@ -7,6 +7,7 @@ Write-ups of security investigations and hands-on practice. Work investigations 
 | # | Title | Tools | Outcome |
 |---|-------|-------|---------|
 | 001 | [Outbound malware detection: Mimecast + Defender XDR](case-studies/001-outbound-malware-detection-mimecast-defender/) | Defender XDR, KQL, Mimecast, PowerShell | Likely false positive, no compromise |
+| 002 | [Phishing report triage at scale](case-studies/002-phishing-report-triage-at-scale/) | Mimecast, Defender, header analysis | Process write-up, 800+ reports triaged |
 
 ## Labs and practice
 
