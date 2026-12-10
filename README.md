@@ -9,7 +9,6 @@ Write-ups of security investigations and hands-on practice. Work investigations 
 | 001 | [Outbound malware detection: Mimecast + Defender XDR](case-studies/001-outbound-malware-detection-mimecast-defender/) | Defender XDR, KQL, Mimecast, PowerShell | Likely false positive, no compromise |
 | 002 | [Phishing report triage at scale](case-studies/002-phishing-report-triage-at-scale/) | Mimecast, Defender, header analysis | Process write-up, 800+ reports triaged |
 | 003 | [Critical .NET Framework vulnerability investigation (NemesIIS)](case-studies/003-critical-dotnet-vulnerability-investigation/) | Defender XDR, Intune, KQL | Open, remediation pending |
-| 003 | [Critical .NET Framework vulnerability investigation (NemesIIS)](case-studies/003-critical-dotnet-vulnerability-investigation/) | Defender XDR, Intune, KQL | Open, remediation pending |
 
 ## Labs and practice
 
